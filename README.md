@@ -1,4 +1,4 @@
-# 랜덤 영상 플레이어
+# Random Video Player | 랜덤 영상 플레이어
 
 Windows 폴더에서 영상 파일을 무작위로 뽑아 재생하는 데스크톱 앱입니다. 여러 편을 한 번에 고를 수 있고, 원하면 추첨 이력을 기억해 아직 뽑지 않은 영상부터 선택합니다.
 
@@ -35,3 +35,43 @@ SHA-256: `19DC43E507E3ADA931BA9102B6E5D0F05E0A2BFE65F738E484052CD2EC5AF735`
 ## 라이선스
 
 저장소는 공개되어 있지만, 별도 오픈소스 라이선스는 지정하지 않았습니다.
+
+---
+
+## English
+
+A lightweight Windows desktop app that randomly selects videos from a folder and opens them in your preferred player.
+
+### Download
+
+Download the [latest Windows ZIP release](../../releases/latest), extract it, and run `랜덤_영상_플레이어.exe`. Python is not required for the bundled executable.
+
+### Features
+
+- Randomly select a configurable number of videos
+- Optionally include subfolders
+- Remember up to 8 recently used folders
+- Optional repeat prevention with persistent, folder-specific draw history
+- When a draw uses up the remaining videos, continue with a new cycle; if needed, combine the remaining items with picks from the next cycle
+- Prefer PotPlayer when installed; otherwise use the Windows default app for video files
+- Use a temporary playlist to avoid command-line length problems with long file paths
+
+Supported formats: 3GP, AVI, M2TS, M4V, MKV, MOV, MP4, MPEG, MPG, MTS, TS, WEBM, and WMV.
+
+### Source code
+
+- `RandomVideoPlayer.cs`: C# WinForms source used for the Windows executable
+- `랜덤_영상_재생기.pyw`: Python 3 / Tkinter version
+
+Settings and draw history are stored in the current Windows user's AppData folder. The app does not modify video files.
+
+### Executable and security
+
+Release ZIP: `random-video-player-windows.zip`  
+SHA-256: `19DC43E507E3ADA931BA9102B6E5D0F05E0A2BFE65F738E484052CD2EC5AF735`
+
+The executable is unsigned, so Windows SmartScreen or antivirus software may show a warning. Review the source code and compare the SHA-256 checksum if desired.
+
+### License
+
+This repository is public, but no open-source license has been specified.
