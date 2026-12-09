@@ -27,7 +27,7 @@ Windows 폴더에서 영상 파일을 무작위로 뽑아 재생하는 데스크
 
 ## 실행 파일 정보
 
-릴리스 ZIP: `랜덤_영상_플레이어_EXE.zip`  
+릴리스 ZIP: `random-video-player-windows.zip`  
 SHA-256: `19DC43E507E3ADA931BA9102B6E5D0F05E0A2BFE65F738E484052CD2EC5AF735`
 
 실행 파일은 코드 서명되지 않았으므로 Windows SmartScreen 또는 백신에서 경고할 수 있습니다. 실행 전에는 소스를 검토하고, 필요하면 위 SHA-256 값을 다운로드 파일과 비교해 주세요.
